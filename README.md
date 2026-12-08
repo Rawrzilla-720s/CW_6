@@ -9,7 +9,7 @@ CW-06 for CSC 4370: a React 16 app built from class components.
 - `src/App.js` holds the produce data and passes it to `FilteredList` as `items`.
 - `src/App.css` holds the custom styling.
 
-Live site: https://rawrzilla-720s.github.io/CW_6
+Live site: [https://rawrzilla-720s.github.io/CW_6](https://codd.cs.gsu.edu/~smurugavvel1/WP/CW/cw06/)
 
 ## Run it
 
